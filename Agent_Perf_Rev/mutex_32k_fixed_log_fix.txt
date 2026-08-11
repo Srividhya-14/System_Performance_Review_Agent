@@ -1,0 +1,13 @@
+File: main
+Type: delay
+Time: Aug 11, 2026 at 9:57pm (IST)
+Showing nodes accounting for 408.71ms, 100% of 408.71ms total
+Dropped 26 nodes (cum <= 2.04ms)
+      flat  flat%   sum%        cum   cum%
+  405.71ms 99.27% 99.27%   405.71ms 99.27%  runtime._LostContendedRuntimeLock
+       3ms  0.73%   100%        3ms  0.73%  sync.(*Mutex).Unlock
+         0     0%   100%        3ms  0.73%  net/http.(*Server).Serve.gowrap3
+         0     0%   100%        3ms  0.73%  net/http.(*conn).serve
+         0     0%   100%     2.07ms  0.51%  sync.(*Pool).Get
+         0     0%   100%     2.16ms  0.53%  sync.(*Pool).pin
+         0     0%   100%     2.16ms  0.53%  sync.(*Pool).pinSlow

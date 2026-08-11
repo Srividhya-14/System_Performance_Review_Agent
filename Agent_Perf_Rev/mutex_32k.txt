@@ -1,0 +1,14 @@
+File: main
+Type: delay
+Time: Aug 11, 2026 at 9:37pm (IST)
+Showing nodes accounting for 1195.31s, 99.54% of 1200.88s total
+Dropped 42 nodes (cum <= 6s)
+      flat  flat%   sum%        cum   cum%
+  1195.31s 99.54% 99.54%   1195.31s 99.54%  sync.(*Mutex).Unlock
+         0     0% 99.54%   1195.29s 99.53%  main.getItem
+         0     0% 99.54%   1195.29s 99.53%  main.main.func2
+         0     0% 99.54%   1195.29s 99.53%  net/http.(*ServeMux).ServeHTTP
+         0     0% 99.54%   1195.31s 99.54%  net/http.(*Server).Serve.gowrap3
+         0     0% 99.54%   1195.31s 99.54%  net/http.(*conn).serve
+         0     0% 99.54%   1195.29s 99.53%  net/http.HandlerFunc.ServeHTTP
+         0     0% 99.54%   1195.29s 99.53%  net/http.serverHandler.ServeHTTP

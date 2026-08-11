@@ -1,0 +1,77 @@
+File: main
+Type: cpu
+Time: Aug 11, 2026 at 9:37pm (IST)
+Duration: 15.11s, Total samples = 21.16s (140.07%)
+Showing nodes accounting for 20.09s, 94.94% of 21.16s total
+Dropped 202 nodes (cum <= 0.11s)
+      flat  flat%   sum%        cum   cum%
+     9.16s 43.29% 43.29%      9.17s 43.34%  syscall.syscall
+     6.67s 31.52% 74.81%      6.67s 31.52%  runtime.kevent
+     2.30s 10.87% 85.68%      2.30s 10.87%  runtime.pthread_cond_wait
+     1.23s  5.81% 91.49%      1.23s  5.81%  runtime.pthread_cond_signal
+     0.46s  2.17% 93.67%      0.46s  2.17%  runtime.usleep
+     0.06s  0.28% 93.95%      0.11s  0.52%  runtime.mallocgc
+     0.06s  0.28% 94.23%      0.39s  1.84%  runtime.stealWork
+     0.04s  0.19% 94.42%      0.33s  1.56%  runtime.gcDrain
+     0.03s  0.14% 94.57%      0.21s  0.99%  runtime.lock2
+     0.03s  0.14% 94.71%      6.70s 31.66%  runtime.netpoll
+     0.02s 0.095% 94.80%      9.77s 46.17%  runtime.findRunnable
+     0.01s 0.047% 94.85%      0.27s  1.28%  net/http.(*conn).readRequest
+     0.01s 0.047% 94.90%      0.29s  1.37%  runtime.runqsteal
+     0.01s 0.047% 94.94%     10.21s 48.25%  runtime.schedule
+         0     0% 94.94%      2.47s 11.67%  bufio.(*Reader).Peek
+         0     0% 94.94%      2.47s 11.67%  bufio.(*Reader).fill
+         0     0% 94.94%      2.02s  9.55%  bufio.(*Writer).Flush
+         0     0% 94.94%      3.08s 14.56%  fmt.Fprintf
+         0     0% 94.94%      3.14s 14.84%  internal/poll.(*FD).Read
+         0     0% 94.94%      6.04s 28.54%  internal/poll.(*FD).Write
+         0     0% 94.94%      9.17s 43.34%  internal/poll.ignoringEINTRIO (inline)
+         0     0% 94.94%      1.02s  4.82%  log.(*Logger).output
+         0     0% 94.94%      1.02s  4.82%  log.Printf (inline)
+         0     0% 94.94%      4.21s 19.90%  main.getItem
+         0     0% 94.94%      4.21s 19.90%  main.main.func2
+         0     0% 94.94%      3.16s 14.93%  net.(*conn).Read
+         0     0% 94.94%      1.99s  9.40%  net.(*conn).Write
+         0     0% 94.94%      3.15s 14.89%  net.(*netFD).Read
+         0     0% 94.94%      1.99s  9.40%  net.(*netFD).Write
+         0     0% 94.94%      4.24s 20.04%  net/http.(*ServeMux).ServeHTTP
+         0     0% 94.94%      9.12s 43.10%  net/http.(*conn).serve
+         0     0% 94.94%      2.47s 11.67%  net/http.(*connReader).Read
+         0     0% 94.94%      0.71s  3.36%  net/http.(*connReader).backgroundRead
+         0     0% 94.94%      2.04s  9.64%  net/http.(*response).finishRequest
+         0     0% 94.94%      4.21s 19.90%  net/http.HandlerFunc.ServeHTTP
+         0     0% 94.94%      1.99s  9.40%  net/http.checkConnErrorWriter.Write
+         0     0% 94.94%      0.18s  0.85%  net/http.readRequest
+         0     0% 94.94%      4.24s 20.04%  net/http.serverHandler.ServeHTTP
+         0     0% 94.94%      4.05s 19.14%  os.(*File).Write
+         0     0% 94.94%      4.05s 19.14%  os.(*File).write (inline)
+         0     0% 94.94%      0.25s  1.18%  runtime.gcBgMarkWorker
+         0     0% 94.94%      0.33s  1.56%  runtime.gcBgMarkWorker.func2
+         0     0% 94.94%      0.24s  1.13%  runtime.gcDrainMarkWorkerDedicated (inline)
+         0     0% 94.94%      0.16s  0.76%  runtime.injectglist
+         0     0% 94.94%      0.11s  0.52%  runtime.injectglist.func1
+         0     0% 94.94%      0.20s  0.95%  runtime.lock (inline)
+         0     0% 94.94%      0.21s  0.99%  runtime.lockWithRank (inline)
+         0     0% 94.94%      2.32s 10.96%  runtime.mPark (inline)
+         0     0% 94.94%      0.17s   0.8%  runtime.markroot
+         0     0% 94.94%      0.17s   0.8%  runtime.markroot.func1
+         0     0% 94.94%     10.21s 48.25%  runtime.mcall
+         0     0% 94.94%      0.53s  2.50%  runtime.newproc.func1
+         0     0% 94.94%      2.32s 10.96%  runtime.notesleep
+         0     0% 94.94%      1.29s  6.10%  runtime.notewakeup
+         0     0% 94.94%      0.18s  0.85%  runtime.osyield (inline)
+         0     0% 94.94%     10.19s 48.16%  runtime.park_m
+         0     0% 94.94%      0.16s  0.76%  runtime.ready
+         0     0% 94.94%      0.42s  1.98%  runtime.resetspinning
+         0     0% 94.94%      0.28s  1.32%  runtime.runqgrab
+         0     0% 94.94%      0.17s   0.8%  runtime.scanstack
+         0     0% 94.94%      2.32s 10.96%  runtime.semasleep
+         0     0% 94.94%      1.30s  6.14%  runtime.semawakeup
+         0     0% 94.94%      1.22s  5.77%  runtime.startm
+         0     0% 94.94%      2.33s 11.01%  runtime.stopm
+         0     0% 94.94%      1.13s  5.34%  runtime.systemstack
+         0     0% 94.94%      1.15s  5.43%  runtime.wakep
+         0     0% 94.94%      3.13s 14.79%  syscall.Read (inline)
+         0     0% 94.94%      6.04s 28.54%  syscall.Write (inline)
+         0     0% 94.94%      3.13s 14.79%  syscall.read
+         0     0% 94.94%      6.04s 28.54%  syscall.write
