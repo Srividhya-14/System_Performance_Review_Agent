@@ -1,1 +1,2 @@
 # System_Performance_Review_Agent
+Built a tool-calling LLM agent (Python, local Qwen3-8B via Ollama, no framework) that autonomously diagnoses performance bottlenecks in a Go HTTP service by orchestrating vegeta load sweeps, pprof CPU/mutex profiling under load, and line-numbered source inspection, with harness-level verification gates that reject reports citing unmeasured or unread evidence. Applied the same method to identify a disk write and global logging mutex inside a critical section, cutting p99 latency at 32k rps from 8.6 ms to 0.31 ms (27x).
